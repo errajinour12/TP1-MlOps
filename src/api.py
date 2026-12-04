@@ -276,6 +276,11 @@ def predict(req: PredictRequest) -> dict[str, Any]:
         "plan_type": req.plan_type.strip().lower(),
         "region": req.region.strip().upper(),
     }
+    if not features["plan_type"] or not features["region"]:
+        raise HTTPException(
+            status_code=400,
+            detail="plan_type et region ne doivent pas etre vides",
+        )
 
 
     X_df = pd.DataFrame([features])
