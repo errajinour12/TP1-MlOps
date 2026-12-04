@@ -195,7 +195,7 @@ def main(n: int = 1200, seed: int = 42) -> None:
         f"(rows={len(df)}, seed={seed})"
     )
 
-
+# Modification appliquée à ce fichier en ajoutant ce commentaire
 
 if __name__ == "__main__":
     main()

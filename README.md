@@ -38,7 +38,7 @@ uvicorn app:app --reload
 
 ## Technologies
 
-Python, Pandas, NumPy, Scikit-learn, Joblib, FastAPI, Uvicorn, Pydantic, JSON, SHA-256
+Python, Pandas, NumPy, Scikit-learn, Joblib, FastAPI, Uvicorn, Pydantic, JSON, SHA-256, Git
 
 ## Concepts MLOps
 
