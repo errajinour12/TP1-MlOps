@@ -47,3 +47,5 @@ Reproductibilité, Data Quality, Data Leakage, Quality Gate, Model Registry, Mod
 ## Limites et perspectives
 
 Infrastructure locale et simplifiée. Pistes : utiliser le seuil optimisé dans l'API, synchroniser les stats avec le modèle actif, automatiser le pipeline, intégrer MLflow, utiliser une détection de drift plus avancée.
+
+## Test du workflow CI sur une branche feature.
